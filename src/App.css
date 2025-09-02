@@ -40,3 +40,52 @@
 .read-the-docs {
   color: #888;
 }
+
+.App {
+  background: linear-gradient(135deg, #646cff 0%, #61dafb 100%);
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+  padding: 3em 2em;
+  max-width: 400px;
+  margin: 4em auto;
+  text-align: center;
+}
+
+h1 {
+  color: #fff;
+  margin-bottom: 1.5em;
+  font-size: 2.5em;
+  letter-spacing: 2px;
+}
+
+.Counter {
+  font-size: 3em;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 1em;
+  background: rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  padding: 0.5em 0;
+  width: 100px;
+  margin: 0 auto 1em auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+button {
+  margin: 0 0.5em;
+  font-size: 1.5em;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: #fff;
+  color: #646cff;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: background 0.2s, color 0.2s;
+}
+
+button:hover {
+  background: #646cff;
+  color: #fff;
+}

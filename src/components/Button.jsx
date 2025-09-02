@@ -1,3 +1,3 @@
-export default function Button({ content }) {
-  return <button>{content}</button>;
+export default function Button({ content, click }) {
+  return <button onClick={click}>{content}</button>;
 }
